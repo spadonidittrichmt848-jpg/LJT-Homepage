@@ -20,7 +20,7 @@ Research Interests and Skills
 Education
 ======
 * **Ph.D. in Computer Science** (2024 - Present)  
-  Hong Kong University of Science and Technology (HKUST) -- HKUST NLP Group  
+  Hong Kong University of Science and Technology (HKUST), HKUST NLP Group  
   Supervisor: Professor Junxian He
 * **B.Eng.** (2020 - 2024)  
   Shanghai Jiao Tong University (SJTU), graduated in June 2024  
